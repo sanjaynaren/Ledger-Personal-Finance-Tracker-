@@ -1,0 +1,28 @@
+@tailwind base;
+@tailwind components;
+@tailwind utilities;
+
+@layer base {
+  body {
+    @apply bg-paper text-ink;
+  }
+  ::selection {
+    @apply bg-brass-400/40;
+  }
+}
+
+@layer utilities {
+  .tabular {
+    font-variant-numeric: tabular-nums;
+  }
+  .ledger-rule {
+    background-image: repeating-linear-gradient(
+      to right,
+      theme("colors.ledger.300") 0,
+      theme("colors.ledger.300") 4px,
+      transparent 4px,
+      transparent 9px
+    );
+    height: 1px;
+  }
+}
